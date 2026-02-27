@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi I'm Paunita👋
 
-<!--
-**paunita-dima/paunita-dima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 Beginner Python Learner  
+💡 Interested in building AI tools and web development  
+🌱 Currently learning Python fundamentals  
+🚀 Working toward building my first programming projects  
 
-Here are some ideas to get you started:
+## 🎯 Goals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learn Python programming basics  
+- Build my first 3 small projects  
+- Start creating useful digital tools  
+
+## 🛠 Learning Now
+
+- Python fundamentals  
+- Problem solving  
+- GitHub basics  
+
+## 📫 Connect
+
+- GitHub: https://github.com/paunita-dima
